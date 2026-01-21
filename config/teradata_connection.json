@@ -1,0 +1,7 @@
+{
+  "host": "192.168.29.201",
+  "port": 1025,
+  "user": "dbc",
+  "password": "dbc",
+  "database": "my_teradata_db"
+}
